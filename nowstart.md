@@ -1,1 +1,0 @@
-![](http://robots.shen-x.com/static/git/stat0.png)
