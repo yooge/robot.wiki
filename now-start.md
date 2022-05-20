@@ -1,3 +1,5 @@
+.
+# 点这里-->[详细文档](https://yooge.github.io/robot-docs/)
 ## 控制代码
 ```js
 launchApp("微信"); 
